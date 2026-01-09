@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Lista de Tareas</h1>
+    </header>
+
+    <main>
+        <section class="todo-container">
+            <form id="taskForm">
+                <input type="text" id="taskInput" class="input" placeholder="Escribe una tarea...">
+                <button type="submit" class="btn-primary">Agregar</button>
+            </form>
+
+
+            <p id="counter">Tareas pendientes: 0</p>
+
+            <ul id="taskList"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Todo List - Prueba Técnica</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
